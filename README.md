@@ -1,35 +1,41 @@
 <div align="center">
 
-# SAMRAGNYI BHOWMICK
-
-**LEARN • BUILD • EVOLVE**
+<!-- PREMIUM COLORFUL BANNER -->
+<a href="https://github.com/Samragnyi">
+  <img src="https://raw.githubusercontent.com/Samragnyi/Samragnyi/main/banner.png" alt="SAMRAGNYI BHOWMICK - THINK • DEVELOP • CREATE" width="100%" style="max-width: 850px; border-radius: 12px;" />
+</a>
 
 <br>
 
+<!-- DYNAMIC TYPING SVG -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=520&lines=Turning+Ideas+Into+Projects;Learning+Full-Stack+Development+%F0%9F%92%BB" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=00E5FF&center=true&vCenter=true&width=450&lines=Learning+Full-Stack+Development+%F0%9F%92%BB;Turning+Ideas+Into+Projects+%E2%9C%A8" alt="Typing SVG" />
 </a>
 
 <br><br>
 
-<a href="https://github.com/Samragnyi">
+<!-- SOCIAL BADGES -->
+<a href="https://github.com/Samragnyi" target="_blank">
   <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </a>
-<a href="YOUR_LINKEDIN_URL_HERE">
+<a href="https://linkedin.com/in/YOUR_LINKEDIN_USERNAME" target="_blank">
   <img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
-<a href="mailto:YOUR_EMAIL_HERE">
+<a href="mailto:YOUR_EMAIL@gmail.com" target="_blank">
   <img src="https://img.shields.io/badge/GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
 </a>
-<a href="YOUR_INSTAGRAM_URL_HERE">
+<a href="https://instagram.com/YOUR_INSTAGRAM_USERNAME" target="_blank">
   <img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
 </a>
 
-<br>
+<br><br>
 
+<!-- VISITOR COUNTER -->
 <img src="https://komarev.com/ghpvc/?username=Samragnyi&label=PROFILE%20VIEWS&color=7c3aed&style=flat" alt="Profile views" />
 
 </div>
+
+<hr style="border: 1px solid #1f2937; margin: 30px 0;">
 
 ---
 

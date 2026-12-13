@@ -1,8 +1,8 @@
 <div align="center">
 
-<a href="https://github.com/Samragnyi">
-  <img src="https://raw.githubusercontent.com/Samragnyi/Samragnyi/main/banner.png" alt="SAMRAGNYI BHOWMICK - LEARN • BUILD • EVOLVE" width="100%" />
-</a>
+# SAMRAGNYI BHOWMICK
+
+**LEARN • BUILD • EVOLVE**
 
 <br>
 

@@ -1,10 +1,35 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,100:5b21b6&height=180&section=header&text=SAMRAGNYI%20BHOWMICK&fontSize=48&fontColor=ffffff&animation=fadeIn&desc=THINK%20%7C%20DEVELOP%20%7C%20CREATE&descAlignY=75&fontAlignY=45" width="100%" />
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub!;Learning+%26+Building+Every+Day;Exploring+the+World+of+Technology;Turning+Ideas+Into+Projects" />
-</p>
+# SAMRAGNYI BHOWMICK
+
+**LEARN • BUILD • EVOLVE**
+
+<br>
+
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=520&lines=Turning+Ideas+Into+Projects;Learning+Full-Stack+Development+%F0%9F%92%BB" alt="Typing SVG" />
+</a>
+
+<br><br>
+
+<a href="https://github.com/Samragnyi">
+  <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
+<a href="YOUR_LINKEDIN_URL_HERE">
+  <img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="mailto:YOUR_EMAIL_HERE">
+  <img src="https://img.shields.io/badge/GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+</a>
+<a href="YOUR_INSTAGRAM_URL_HERE">
+  <img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+</a>
+
+<br>
+
+<img src="https://komarev.com/ghpvc/?username=Samragnyi&label=PROFILE%20VIEWS&color=7c3aed&style=flat" alt="Profile views" />
+
+</div>
 
 ---
 

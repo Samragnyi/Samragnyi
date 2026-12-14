@@ -1,152 +1,216 @@
+
+<!-- ===================================================== -->
+<!--                 SAMRAGNYI BHOWMICK                    -->
+<!--                   GITHUB PROFILE                      -->
+<!-- ===================================================== -->
+
 <div align="center">
 
-# SAMRAGNYI BHOWMICK
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,40:6C2BFF,75:E440A0,100:00C9FF&height=190&section=header&text=SAMRAGNYI%20BHOWMICK&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=LEARN%20%E2%80%A2%20BUILD%20%E2%80%A2%20EVOLVE&descAlignY=60&descSize=17" width="100%" alt="Samragnyi Bhowmick profile banner"/>
 
-**LEARN • BUILD • EVOLVE**
+<br/>
 
-<br>
+### 💻 Building Ideas Into Reality with Technology ✨
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=00E5FF&center=true&vCenter=true&width=450&lines=Learning+Full-Stack+Development+%F0%9F%92%BB;Turning+Ideas+Into+Projects+%E2%9C%A8" alt="Typing SVG" />
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1000&color=29B6F6&center=true&vCenter=true&width=600&lines=BCA+Student+%7C+Aspiring+Developer;Exploring+Full+Stack+Development;Learning+Python+%7C+C+%7C+JavaScript;Building+Meaningful+Digital+Projects" alt="Typing introduction"/>
 
-<br><br>
+<br/><br/>
 
 <a href="https://github.com/Samragnyi">
-  <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
-<a href="https://www.linkedin.com/in/samragnyi">
-  <img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+<a href="https://linkedin.com/in/samragnyi/">
+<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 <a href="mailto:bhowmicksamragnyee@gmail.com">
-  <img src="https://img.shields.io/badge/GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+<img src="https://img.shields.io/badge/GMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
-<a href="https://www.instagram.com/_littlechillbaby_?jplx=bXNsZ2hiZXU4Mmlm">
-  <img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+<a href="https://www.instagram.com/_littlechillbaby_/">
+<img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
 </a>
 
-<br><br>
+<br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=Samragnyi&label=PROFILE%20VIEWS&color=7c3aed&style=flat" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=Samragnyi&label=PROFILE+VIEWS&color=8957e5&style=for-the-badge" alt="Profile views"/>
 
 </div>
 
 ---
 
-## 🌟 About Me
+<!-- ABOUT ME -->
 
-🎓 I'm Samragnyi, a first-year BCA student.
+## 👩‍💻 About Me
 
-🌱 Currently learning programming and Full-Stack Web Development.
+<img align="right" width="125" src="https://github.com/Samragnyi.png" alt="Samragnyi GitHub avatar"/>
 
-💻 Exploring HTML, CSS, JavaScript, Python and C.
+🎓 First-year BCA student at JIS University.
 
-🔭 Interested in Frontend Development, Backend Development and UI/UX Design.
+💻 Aspiring Full-Stack Developer.
 
-🎨 Enjoy creating clean, creative and user-friendly designs.
+🌱 Currently learning programming and web development.
 
-🚀 Passionate about learning new technologies and building real-world projects.
+🚀 Exploring HTML, CSS, JavaScript, Python and C.
 
-🤝 Open to collaboration, hackathons and learning opportunities.
+🎨 Interested in UI/UX and creative web design.
 
-💡 My goal is to become a skilled developer and turn creative ideas into reality.
+🤝 Open to collaborations, hackathons and learning opportunities.
+
+✨ Passionate about turning creative ideas into real-world projects.
+
+<br clear="right"/>
 
 ---
 
-## 🌐 Connect With Me
+<!-- TECHNOLOGY STACK -->
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/samragnyi/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
+## 🛠️ Tech Stack & Tools
 
-  <a href="https://github.com/Samragnyi">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-
-  <a href="mailto:bhowmicksamragnyee@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://www.instagram.com/_littlechillbaby_?knvt=MWlmOGdhdGRrcTI5dw==">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-  </a>
-</p>
-  
----
-
-## 💻 Tech Stack & Tools
-
-### 👩‍💻 Programming Languages
+### 💻 Programming Languages
 
 <p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
+<img src="https://skillicons.dev/icons?i=python,c,js,html,css" alt="Programming languages"/>
 </p>
 
-### 🛠️ Development & Design
+### 🌐 Web Development
 
 <p>
-  <img src="https://img.shields.io/badge/Frontend_Development-FF6F61?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Backend_Development-6DB33F?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/UI%2FUX_Design-FF61F6?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Full_Stack_Development-7B68EE?style=for-the-badge" />
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,tailwind" alt="Web development technologies"/>
 </p>
 
 ### ⚙️ Tools & Platforms
 
 <p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,figma,firebase,supabase" alt="Development tools"/>
 </p>
 
 ---
+
+<!-- FEATURED PROJECTS -->
+
+## 🚀 Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3>🤝 Sahyog</h3>
+
+**Cooperative Service Marketplace**
+
+A platform connecting customers with verified skilled workers through transparent pricing and location-based matching.
+
+- Verified worker profiles
+- Geo-based worker matching
+- Transparent booking system
+- Cooperative-focused ecosystem
+
+<a href="https://sahyogapp.vercel.app/">
+<img src="https://img.shields.io/badge/VIEW_LIVE_PROJECT-6C2BFF?style=for-the-badge" alt="Sahyog live project"/>
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>🏛️ GovtConnect</h3>
+
+**Government Benefits Discovery Platform**
+
+A citizen-focused platform for discovering government schemes, benefits and public services.
+
+- Scheme discovery
+- Eligibility information
+- Organized government services
+- Citizen-focused interface
+
+<a href="https://govt-connect.vercel.app/">
+<img src="https://img.shields.io/badge/VIEW_LIVE_PROJECT-00A6ED?style=for-the-badge" alt="GovtConnect live project"/>
+</a>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<h3>📅 DayMate</h3>
+
+**Daily Routine Management**
+
+A web application focused on helping users follow and manage their daily routines.
+
+- Daily routine management
+- Productivity-focused experience
+
+<a href="https://github.com/Samragnyi/DayMate">
+<img src="https://img.shields.io/badge/VIEW_REPOSITORY-8957E5?style=for-the-badge" alt="DayMate repository"/>
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>🪔 Diwali Digital Diya</h3>
+
+**Interactive Festive Experience**
+
+An interactive Diwali greeting website combining traditional celebrations with modern web technology.
+
+- Digital diyas and rangoli
+- Personalized greeting cards
+- Fireworks and festive animations
+- Interactive experiences
+
+<a href="https://diwali-greeting-website-5f35.vercel.app/">
+<img src="https://img.shields.io/badge/VIEW_LIVE_PROJECT-E4405F?style=for-the-badge" alt="Diwali project"/>
+</a>
+
+<a href="https://github.com/Samragnyi/Diwali-Greeting-Website">
+Repository
+</a>
+
+</td>
+</tr>
+</table>
+
+---
+
+<!-- GITHUB STATISTICS -->
 
 ## 📊 GitHub Statistics
 
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Samragnyi&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Samragnyi&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Samragnyi&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Samragnyi&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages"/>
+
+<br/><br/>
+
+<img width="85%" src="https://streak-stats.demolab.com?user=Samragnyi&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
+
+</div>
 
 ---
 
-## 🔥 Contribution Streak
+<!-- DEVELOPER PHILOSOPHY -->
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Samragnyi&theme=tokyonight&hide_border=true" />
-</p>
+## 💡 My Developer Philosophy
 
----
+<div align="center">
 
-## 🚀 My Projects
+### "Great things are done by a series of small things brought together."
 
-Here are some projects I'm working on and exploring:
+<br/>
 
-| Project | Description | Website |
-|---|---|---|
-| 🌐 Web Development | Exploring and building responsive websites. | Coming Soon |
-| 🤝 Sahyog | A cooperative-owned digital service marketplace connecting customers and skilled workers. | [🚀 Visit Website](https://sahyogapp.vercel.app/) |
-| 🪔 Diwali Digital Diya | An interactive Diwali greeting website with festive features. | [✨ Visit Website](https://diwali-greeting-website-sandy.vercel.app/) |
-| 💻 C Programming | Practising programming fundamentals and problem-solving. | Learning |
+**🌱 KEEP LEARNING**
 
----
+**💻 KEEP BUILDING**
 
-## ✍️ Developer Quote
+**🚀 KEEP GROWING**
 
-<p align="center">
-  <i>"Great things are done by a series of small things brought together."</i>
-</p>
+<br/>
 
-<h3 align="center">
-  🌱 Keep Learning | Keep Building | Keep Growing 🚀
-</h3>
+⭐ Thank you for visiting my GitHub profile! ⭐
 
-<p align="center">
-  ⭐ Thank you for visiting my profile! ⭐
-</p>
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:007CF0,100:00DFD8&height=120&section=footer" /></div>
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9FF,50:E440A0,100:6C2BFF&height=110&section=footer" width="100%" alt="Footer banner"/>

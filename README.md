@@ -163,9 +163,6 @@ An interactive Diwali greeting website combining traditional celebrations with m
 <img src="https://img.shields.io/badge/VIEW_LIVE_PROJECT-E4405F?style=for-the-badge" alt="Diwali project"/>
 </a>
 
-<a href="https://github.com/Samragnyi/Diwali-Greeting-Website">
-Repository
-</a>
 
 </td>
 </tr>

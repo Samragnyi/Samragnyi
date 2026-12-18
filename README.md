@@ -39,7 +39,7 @@
 
 <!-- ABOUT ME -->
 
-## 👩‍💻 About Me
+## 👩‍💻 About Me:
 
 <img align="right" width="125" src="https://github.com/Samragnyi.png" alt="Samragnyi GitHub avatar"/>
 
